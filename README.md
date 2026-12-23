@@ -6,6 +6,8 @@ Individual submission by Frank Peterlein to **Track 1 ("Containment: what standa
 
 **Submitted state.** The paper as submitted to the sprint is commit [`450ddf5`](https://github.com/frnkptrln/control-by-attack-phase-matrix/commit/450ddf5a34a8f69cbab16db7618b4714200b771b) (13 September 2026), tagged `submitted`; the evidence reader below is pinned to it. Everything after it is dated and says what it changes relative to that state.
 
+**Corrections.** [`paper/corrections-2026-12-23.md`](paper/corrections-2026-12-23.md) lists where the submitted paper contradicts its own tables. Two items change a claim: the victim named a control for four of the ten phases, not for most, and the admission policy it named as a cause (row F4) is not declared changed in any statement the paper read.
+
 ## Contents
 
 | path | what |
